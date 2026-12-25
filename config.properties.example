@@ -1,0 +1,7 @@
+# Copy this file to config.properties and fill in YOUR values.
+# config.properties is listed in .gitignore, so it is never pushed to GitHub.
+db.url=jdbc:mysql://localhost:3306/lifelink
+db.user=root
+db.password=CHANGE_ME
+# Secret key needed to register an Administrator. Choose your own and share it only with admins.
+admin.key=CHANGE_ME_TOO
